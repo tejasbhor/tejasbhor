@@ -1,4 +1,4 @@
-![Tejas Bhor — Applied AI & Cloud Engineering](./signal.svg)
+![Tejas Bhor — Applied AI & Cloud Engineering](./applied-ai-cloud.svg)
 
 I build software that uses AI to classify civic reports, transcribe speech, and visualize satellite imagery. I also make desktop tools for managing personal data.
 
