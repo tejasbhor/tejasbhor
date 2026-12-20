@@ -1,15 +1,17 @@
 ![Tejas Bhor — Applied AI & Cloud Engineering](./applied-ai-cloud.svg)
 
-**Why can’t I copy a sentence I just heard as easily as one I can see?**
+## Questions I’ve tried to answer with code
 
-I like answering questions like this by building something I can try. This one became [Audio Clipboard](https://apps.microsoft.com/detail/9nw0m3r0r0c1). It turns sound playing on a Windows PC into text you can search and copy, even when the speaker switches between Hindi and English.
+**Can I copy what I just heard?**<br>
+[Audio Clipboard](https://apps.microsoft.com/detail/9nw0m3r0r0c1) turns audio playing on a Windows PC into text you can search and copy, even when a conversation switches between Hindi and English.
 
-### Other things I’ve worked on
+**I reported a broken streetlight. What happens next?**<br>
+I led the team behind [CivicLens](https://civiclens.space), where residents can see who’s handling a report and follow the repair through to completion. [Source code](https://github.com/tejasbhor/Civiclens)
 
-**[CivicLens](https://github.com/tejasbhor/Civiclens)** · Report a broken streetlight, see who’s handling it, and follow the repair through to completion. [Visit CivicLens](https://civiclens.space)
+**How did the clouds move between two satellite photos?**<br>
+[AetherGIS](https://github.com/tejasbhor/AetherGIS) estimates the frames in between so you can watch the clouds move across a map.
 
-**[AetherGIS](https://github.com/tejasbhor/AetherGIS)** · Watch clouds move across a map. AetherGIS estimates what happened between satellite images so you can follow the motion.
+**Why are years of photos showing up under one date?**<br>
+[TakeoutFixer](https://github.com/tejasbhor/TakeoutFixer) matches photos and videos with the dates Google saved in separate files, putting your library back in chronological order. [Download](https://github.com/tejasbhor/TakeoutFixer/releases/latest)
 
-**[TakeoutFixer](https://github.com/tejasbhor/TakeoutFixer)** · Get your Google Photos export back in order by the day each photo was taken. [Download for Windows, macOS, or Linux](https://github.com/tejasbhor/TakeoutFixer/releases/latest)
-
-[LinkedIn](https://www.linkedin.com/in/tejasbhor/) · [Audio Clipboard on the Microsoft Store](https://apps.microsoft.com/detail/9nw0m3r0r0c1)
+[Connect on LinkedIn](https://www.linkedin.com/in/tejasbhor/)
