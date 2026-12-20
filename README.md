@@ -1,17 +1,23 @@
 ![Tejas Bhor — Applied AI & Cloud Engineering](./applied-ai-cloud.svg)
 
-## Questions I’ve tried to answer with code
+I’m Tejas. I work on applied AI, cloud infrastructure and desktop tools. My favorite part of engineering is finding the assumption that breaks first. What if every officer is busy? What if the last photo in a backup is damaged?
 
-**Can I copy what I just heard?**<br>
-[Audio Clipboard](https://apps.microsoft.com/detail/9nw0m3r0r0c1) turns audio playing on a Windows PC into text you can search and copy, even when a conversation switches between Hindi and English.
+## Selected work
 
-**What happens after someone reports a broken streetlight?**<br>
-I led the team behind [CivicLens](https://github.com/tejasbhor/Civiclens), an open-source framework that communities can adapt to assign repairs and show residents what happens next.
+**[CivicLens](https://github.com/tejasbhor/Civiclens) · Who owns the next step?**
 
-**How do clouds move between satellite snapshots?**<br>
-[AetherGIS](https://github.com/tejasbhor/AetherGIS) is an open-source framework for exploring that question. It estimates the missing frames and plays them back on a map. You can run it locally while the hosted demo is offline.
+I led the team behind this open-source framework for tracking neighborhood repairs. A community can host it and define its own departments. When a team is at capacity, [the assignment logic](https://github.com/tejasbhor/Civiclens#who-should-handle-a-repair) keeps a report with the responsible department even if another team has someone free.
 
-**Why are years of photos showing up under one date?**<br>
-[TakeoutFixer](https://github.com/tejasbhor/TakeoutFixer) restores original dates from the separate files in a Google Photos export. [Releases](https://github.com/tejasbhor/TakeoutFixer/releases)
+**[AetherGIS](https://github.com/tejasbhor/AetherGIS) · When is a smooth animation misleading?**
+
+This open-source framework estimates cloud movement between satellite images. Two images can look almost identical 90 minutes apart. [The confidence score](https://github.com/tejasbhor/AetherGIS#how-much-should-you-trust-a-generated-frame) accounts for how little we know about that gap. The framework runs locally while the hosted demo is offline.
+
+**[TakeoutFixer](https://github.com/tejasbhor/TakeoutFixer) · Can I trust this photo export?**
+
+TakeoutFixer restores capture dates from Google Photos exports. In the 1.0.2 code, I traded a slower start for [a check that catches a damaged file at the end of a ZIP](https://github.com/tejasbhor/TakeoutFixer#why-check-the-last-photo-before-importing-the-first). [Published releases](https://github.com/tejasbhor/TakeoutFixer/releases)
+
+**[Audio Clipboard](https://apps.microsoft.com/detail/9nw0m3r0r0c1) · Can I copy what I just heard?**
+
+My Windows app turns audio playing on a PC into searchable text you can copy, even when a conversation switches between Hindi and English.
 
 [Connect on LinkedIn](https://www.linkedin.com/in/tejasbhor/)
